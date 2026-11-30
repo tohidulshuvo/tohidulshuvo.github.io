@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Shuvo Tohidul Islam — BBA student at NUCB, Nagoya. Business economics, finance and data analytics." />
+<link rel="icon" href="data:," />
+<title>Shuvo Tohidul Islam — Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#ffffff;
+    --card:#f4f4f5;
+    --card-soft:#f7f7f8;
+    --inner:#ffffff;
+    --ink:#0c0d0e;
+    --ink-2:#3f444a;
+    --muted:#71767d;
+    --faint:#a3a7ad;
+    --line:#e4e4e6;
+    --line-dark:#111214;
+    --blue:#1d9bf0;
+    --radius:22px;
+    --rail:172px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:#e8e8ea}
+  html{scroll-behavior:smooth}
+  a{color:var(--ink)}
+
+  /* ================= TOP NAV ================= */
+  .topnav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.82);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topnav-inner{
+    max-width:1060px;margin:0 auto;
+    padding:10px 24px;
+    display:flex;align-items:center;gap:6px;
+    overflow-x:auto;flex-wrap:nowrap;
+    scrollbar-width:none;
+  }
+  .topnav-inner::-webkit-scrollbar{display:none}
+  .topnav a{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.72rem;font-weight:400;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);text-decoration:none;
+    padding:8px 11px;border-radius:8px;white-space:nowrap;flex:0 0 auto;
+    transition:color .18s ease, background .18s ease;
+  }
+  .topnav a:hover{color:var(--ink);background:var(--card)}
+  .topnav a.nav-linkedin{
+    display:inline-flex;align-items:center;gap:7px;
+    background:var(--ink);color:#fff;font-weight:700;
+    padding:8px 15px;border-radius:9px;margin-right:8px;
+  }
+  .topnav a.nav-linkedin:hover{background:#26282b;color:#fff}
+  .topnav a.nav-linkedin svg{flex:0 0 auto}
+  .sections .card{scroll-margin-top:72px}
+  a:focus-visible, .btn:focus-visible{outline:3px solid #8fb4d8;outline-offset:3px;border-radius:6px}
+  .mono{font-family:"Space Mono", ui-monospace, monospace}
+
+  /* ================= HERO ================= */
+  .hero{
+    max-width:820px;
+    margin:0 auto;
+    padding:72px 24px 0;
+    text-align:center;
+    animation:rise .55s ease both;
+  }
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .hero-photo{
+    width:132px;height:132px;border-radius:50%;
+    object-fit:cover;object-position:center 22%;
+    background:var(--card);
+    display:block;margin:0 auto;
+  }
+  .hero h1{
+    font-size:2.65rem;font-weight:700;letter-spacing:-.025em;line-height:1.12;
+    margin:26px 0 0;
+    display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  }
+  .verified{flex:0 0 auto;display:inline-flex;margin-top:4px}
+  .hero-role{
+    margin:12px auto 0;max-width:640px;
+    color:var(--muted);font-size:1.06rem;line-height:1.55;font-weight:500;
+  }
+  .hero-meta{
+    margin-top:22px;
+    display:flex;align-items:center;justify-content:center;gap:14px 34px;flex-wrap:wrap;
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.92rem;color:var(--ink);
+  }
+  .hero-meta .m-item{display:inline-flex;align-items:center;gap:8px}
+  .hero-meta svg{color:var(--ink);flex:0 0 auto}
+  .hero-meta a{text-decoration:none}
+  .hero-meta a:hover{text-decoration:underline;text-underline-offset:3px}
+  .hero-summary{
+    margin:34px auto 0;max-width:700px;
+    font-size:1.32rem;font-weight:600;line-height:1.5;letter-spacing:-.01em;
+    color:var(--ink);
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    background:#0b0b0c;color:#fff;
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.86rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    text-decoration:none;
+    padding:16px 34px;min-height:54px;border-radius:12px;border:none;cursor:pointer;
+    transition:background .18s ease, transform .18s ease;
+  }
+  .btn:hover{background:#26282b;transform:translateY(-1px)}
+  .hero .btn{margin-top:36px}
+
+  /* Wordmark strip — slowly rotating marquee */
+  .wordmarks{
+    max-width:1060px;margin:64px auto 0;padding:38px 0 6px;
+    border-top:1px solid var(--line);
+    overflow:hidden;
+    -webkit-mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+    mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  }
+  .wordmarks-track{
+    display:flex;width:max-content;
+    animation:wm-scroll 38s linear infinite;
+  }
+  .wordmarks:hover .wordmarks-track{animation-play-state:paused}
+  @keyframes wm-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .wordmarks-set{
+    display:flex;align-items:center;gap:64px;
+    padding-right:64px;flex:0 0 auto;
+  }
+  .wordmarks span{color:#8f939a;white-space:nowrap;line-height:1}
+  .wordmarks .wm-logo{
+    display:block;width:auto;flex:0 0 auto;
+    filter:grayscale(1);opacity:.55;
+    transition:filter .2s ease, opacity .2s ease;
+  }
+  .wordmarks .wm-logo:hover{filter:none;opacity:1}
+  .wm-logo-nucb{height:30px}
+  .wm-logo-lawson{height:19px}
+  .wm-logo-gaotek{height:26px}
+  .wm-logo-yale{height:34px}
+  .wm-nucb{font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:#6f7379 !important}
+  .wm-lawson{font-family:"Space Mono",monospace;font-weight:700;font-size:1rem;letter-spacing:.34em}
+  .wm-nebulae{font-weight:500;font-size:1.02rem;letter-spacing:.14em}
+  .wm-gaotek{font-weight:700;font-size:1.08rem;letter-spacing:.1em;font-style:italic;color:#7c8087 !important}
+  .wm-yale{font-family:Georgia,"Times New Roman",serif;font-size:1.14rem;letter-spacing:.05em}
+  .wm-tedx{font-weight:800;font-size:1.24rem;letter-spacing:.02em;color:#6f7379 !important}
+  .wm-tedx em{font-style:normal;font-weight:500;font-size:.82em;vertical-align:.28em}
+
+  /* ================= SECTION SPINE ================= */
+  .sections{
+    position:relative;
+    max-width:1060px;margin:0 auto;
+    padding:56px 24px 10px;
+  }
+  .sections::before{
+    content:"";position:absolute;
+    left:calc(24px + var(--rail) + 25px);
+    top:104px;bottom:44px;width:2px;
+    background:var(--line);border-radius:2px;
+  }
+  .srow{
+    display:grid;grid-template-columns:var(--rail) minmax(0,1fr);
+    gap:52px;
+    margin-bottom:30px;
+    position:relative;
+  }
+  .srow:last-child{margin-bottom:0}
+  .rail{padding-top:30px;position:relative}
+  .rail::after{
+    content:"";position:absolute;
+    right:-32px;top:44px;
+    width:9px;height:9px;border-radius:50%;
+    background:var(--line-dark);
+    box-shadow:0 0 0 4px var(--bg);
+    z-index:1;
+  }
+  .rail-label{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+    color:var(--ink);
+    border:1.5px solid var(--line-dark);
+    border-radius:7px;
+    padding:8px 12px;margin:0;
+    background:var(--bg);
+    line-height:1.3;
+  }
+  .rail-label .dot{width:6px;height:6px;border-radius:50%;background:var(--ink);flex:0 0 auto}
+
+  .card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:30px;
+    min-width:0;
+  }
+  .card p{margin:0 0 14px;color:var(--ink-2)}
+  .card p:last-child{margin-bottom:0}
+
+  /* About + stats */
+  .about-text p{font-size:1.02rem}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:20px 16px;
+    margin-top:28px;
+  }
+  .stat-num{
+    font-size:2.5rem;font-weight:800;letter-spacing:-.03em;line-height:1;
+    color:var(--ink);font-variant-numeric:tabular-nums;
+  }
+  .stat-label{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.67rem;font-weight:400;letter-spacing:.11em;text-transform:uppercase;
+    color:var(--muted);margin-top:10px;line-height:1.55;
+  }
+
+  /* Experience — white inner cards */
+  .xp-list{display:flex;flex-direction:column;gap:14px}
+  .xp{
+    background:var(--inner);border-radius:16px;
+    padding:22px 24px;
+  }
+  .xp-date{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  .xp-org{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.92rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--ink);margin-top:7px;
+  }
+  .xp-role{font-size:1.04rem;font-weight:700;margin:9px 0 0;line-height:1.35;color:var(--ink)}
+  .xp p{margin:8px 0 0;color:var(--ink-2);font-size:.99rem}
+
+  /* Certificates — white inner rows */
+  .cert-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .cert-list li{
+    display:flex;gap:15px;align-items:flex-start;
+    background:var(--inner);border-radius:16px;padding:18px 20px;
+  }
+  .cert-mark{
+    flex:0 0 auto;width:38px;height:38px;border-radius:50%;
+    background:var(--card);color:var(--ink);
+    display:flex;align-items:center;justify-content:center;margin-top:1px;
+  }
+  .cert-name{font-weight:600;color:var(--ink);line-height:1.4}
+  .cert-org{color:var(--muted);font-size:.93rem;line-height:1.45}
+  .cert-date{
+    margin-left:auto;flex:0 0 auto;
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);white-space:nowrap;padding-top:4px;
+  }
+  .cert-skills{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:10px 0 0;padding:0}
+  .cert-skills li{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--ink);
+    background:var(--card);
+    border:1px solid var(--line);
+    padding:5px 10px;border-radius:7px;
+    line-height:1.3;
+  }
+
+  /* Skills */
+  .skill-group{margin-bottom:24px}
+  .skill-group h3{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 13px;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:0;padding:0}
+  .chips li{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--ink);
+    background:var(--inner);
+    border:1px solid var(--line);
+    padding:9px 14px;border-radius:9px;
+    transition:border-color .18s ease, transform .18s ease;
+  }
+  .chips li:hover{border-color:var(--ink);transform:translateY(-1px)}
+  .tiles{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;list-style:none;padding:0}
+  .tile{
+    width:42px;height:42px;border-radius:11px;flex:0 0 auto;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--inner);
+    border:1px solid var(--line);
+    overflow:hidden;
+    color:#fff;font-weight:700;line-height:1;
+    font-family:"Space Mono", ui-monospace, monospace;
+  }
+  .tile img{width:26px;height:26px;display:block}
+  .tile .tile-fallback{display:none}
+  .tile.no-logo img{display:none}
+  .tile.no-logo .tile-fallback{display:block}
+  .tile-excel.no-logo{background:#217346;font-size:1.05rem}
+  .tile-html.no-logo{background:#e8590c;font-size:.68rem}
+  .tile-css.no-logo{background:#1971c2;font-size:1.05rem}
+  .tile-js.no-logo{background:#e3a008;font-size:.8rem}
+  .tile-git.no-logo{background:#e03131;font-size:1.1rem}
+  .tile-cpp.no-logo{background:#1864ab;font-size:.66rem}
+  .tile-python.no-logo{background:#3776ab;font-size:.8rem}
+
+  /* Tools I use */
+  .tools-group{margin-top:28px}
+  .tools-group h3{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 13px;
+  }
+  .tools-list{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+  .tool{
+    display:flex;align-items:center;gap:11px;
+    background:var(--inner);
+    border:1px solid var(--line);
+    border-radius:11px;
+    padding:8px 15px 8px 8px;
+    transition:border-color .18s ease, transform .18s ease;
+  }
+  .tool:hover{border-color:var(--ink);transform:translateY(-1px)}
+  .tool-icon{
+    width:34px;height:34px;border-radius:8px;flex:0 0 auto;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--card);
+  }
+  .tool-icon img{width:22px;height:22px;display:block}
+  .tool-name{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--ink);white-space:nowrap;line-height:1.3;
+  }
+
+  /* Currently studying */
+  .study-note{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--inner);color:var(--ink);
+    border:1px solid var(--line);
+    font-size:.86rem;font-weight:600;
+    padding:6px 13px;border-radius:999px;margin:0 0 16px;
+  }
+  .study-note .dot{width:8px;height:8px;border-radius:50%;background:var(--ink)}
+  .study-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .study-item{
+    background:var(--inner);border-radius:16px;padding:18px 20px;
+    font-weight:600;color:var(--ink);font-size:1rem;
+  }
+  .study-item span{display:block;font-weight:400;font-size:.88rem;color:var(--muted);margin-top:2px}
+  .study-tile{
+    width:42px;height:42px;border-radius:11px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--card);color:var(--ink);
+    margin-bottom:12px;
+  }
+  .study-tile img{width:26px;height:26px;display:block}
+  .study-tile-glyph{font-size:1.45rem;font-weight:700;line-height:1}
+
+  /* Projects */
+  .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .proj{
+    display:block;background:var(--inner);border-radius:16px;
+    padding:22px;text-decoration:none;color:var(--ink);
+    transition:transform .18s ease;
+  }
+  .proj:hover{transform:translateY(-2px)}
+  .proj-head{display:flex;align-items:flex-start;gap:14px}
+  .proj-tile{
+    width:46px;height:46px;border-radius:12px;flex:0 0 auto;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--card);
+  }
+  .proj-tile img{width:28px;height:28px;display:block}
+  .proj-title{font-size:1.06rem;font-weight:700;line-height:1.3;color:var(--ink)}
+  .proj-handle{
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.82rem;letter-spacing:.03em;color:var(--muted);margin-top:3px;
+  }
+  .proj-arrow{margin-left:auto;flex:0 0 auto;color:var(--faint);padding-top:3px}
+  .proj:hover .proj-arrow{color:var(--ink)}
+  .proj-desc{margin:14px 0 0;font-size:.97rem;color:var(--ink-2)}
+
+  /* Education & languages */
+  .edu-list{display:flex;flex-direction:column;gap:12px}
+  .edu-item{background:var(--inner);border-radius:16px;padding:20px 22px}
+  .edu-item h3{font-size:1.03rem;font-weight:700;margin:0 0 3px;color:var(--ink)}
+  .edu-item p{margin:0;font-size:.96rem}
+  .lang-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .lang-item{background:var(--inner);border-radius:16px;padding:18px 20px}
+  .lang-name{font-weight:700;color:var(--ink);font-size:1.02rem}
+  .lang-level{color:var(--muted);font-size:.9rem;margin-top:2px}
+
+  /* Get in touch */
+  .contact-card{text-align:center;padding:44px 30px}
+  .contact-title{
+    font-size:2rem;font-weight:800;letter-spacing:-.02em;line-height:1.1;
+    margin:0 0 12px;color:var(--ink);
+  }
+  .contact-card p{max-width:34em;margin-left:auto;margin-right:auto}
+  .contact-card .btn{margin-top:22px}
+  .contact-row{
+    margin-top:32px;padding-top:26px;border-top:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;gap:14px 32px;flex-wrap:wrap;
+    font-family:"Space Mono", ui-monospace, monospace;
+    font-size:.86rem;
+  }
+  .contact-row a{
+    display:inline-flex;align-items:center;gap:8px;
+    color:var(--ink);text-decoration:none;white-space:nowrap;
+  }
+  .contact-row a:hover{text-decoration:underline;text-underline-offset:3px}
+  .contact-row a.contact-mail{white-space:normal;overflow-wrap:anywhere}
+  .contact-row svg{flex:0 0 auto;color:var(--ink)}
+
+  footer{
+    max-width:1060px;margin:0 auto;
+    padding:44px 24px 46px;text-align:center;
+    color:var(--muted);font-size:.92rem;
+  }
+  footer .rule{width:44px;height:1px;background:#d9d9dc;margin:0 auto 16px}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .sections::before{display:none}
+    .srow{grid-template-columns:1fr;gap:14px;margin-bottom:34px}
+    .rail{padding-top:0}
+    .rail::after{display:none}
+    .hero{padding-top:52px}
+  }
+  @media (max-width:640px){
+    .hero{padding:44px 18px 0}
+    .hero-photo{width:112px;height:112px}
+    .hero h1{font-size:2rem}
+    .hero-summary{font-size:1.16rem}
+    .hero-meta{gap:10px 22px}
+    .wordmarks{margin-top:48px;padding-top:30px}
+    .wordmarks-set{gap:44px;padding-right:44px}
+    .contact-row{gap:12px 22px;font-size:.8rem}
+    .sections{padding:44px 14px 6px}
+    .card{padding:22px 18px}
+    .stats{grid-template-columns:1fr 1fr;gap:22px 14px}
+    .stat-num{font-size:2.1rem}
+    .study-grid{grid-template-columns:1fr}
+    .proj-grid{grid-template-columns:1fr}
+    .lang-grid{grid-template-columns:1fr}
+    .cert-list li{flex-wrap:wrap}
+    .cert-date{margin-left:0;padding-left:53px}
+    .contact-card{padding:34px 20px}
+    .contact-title{font-size:1.65rem}
+    footer{padding:36px 14px 40px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .hero{animation:none}
+    *{transition:none !important}
+    .wordmarks{
+      -webkit-mask-image:none;mask-image:none;
+      padding-left:24px;padding-right:24px;
+    }
+    .wordmarks-track{animation:none;width:auto;justify-content:center}
+    .wordmarks-set{flex-wrap:wrap;justify-content:center;padding-right:0}
+    .wordmarks-set-duplicate{display:none}
+  }
+</style>
+</head>
+<body>
+
+  <!-- ================= TOP NAV ================= -->
+  <nav class="topnav" aria-label="Shortcut navigation">
+    <div class="topnav-inner">
+      <a class="nav-linkedin" href="https://www.linkedin.com/in/tohidul-islam-shuvo/" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+        LinkedIn
+      </a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#skills">Skills</a>
+      <a href="#studying">Studying</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#languages">Languages</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <img class="hero-photo" src="assets/linkedin-profile.jpg" alt="Portrait of Shuvo Tohidul Islam" width="800" height="800" />
+    <h1>Shuvo Tohidul Islam
+      <span class="verified" aria-label="Verified profile">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1d9bf0"/><path d="M8 12.4l2.6 2.6L16.2 9.4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </h1>
+    <p class="hero-role">BBA Student at NUCB, Nagoya | Business Economics, Finance &amp; Data Analytics | Self-studying Probability, Statistics &amp; C++</p>
+    <div class="hero-meta">
+      <span class="m-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Nagoya, Japan
+      </span>
+      <a class="m-item" href="https://www.linkedin.com/in/tohidul-islam-shuvo/" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        LinkedIn
+      </a>
+    </div>
+    <p class="hero-summary">I&rsquo;m a second-year BBA student at Nagoya University of Commerce &amp; Business (NUCB), originally from Bangladesh and now based in Nagoya, Japan.</p>
+    <a class="btn" href="https://www.linkedin.com/in/tohidul-islam-shuvo/" target="_blank" rel="noopener">View LinkedIn</a>
+  </header>
+
+  <!-- Organisation wordmarks — rotating strip -->
+  <div class="wordmarks" aria-label="Organisations">
+    <div class="wordmarks-track">
+      <div class="wordmarks-set">
+        <img class="wm-logo wm-logo-nucb" src="assets/logos/org-nucb.svg" alt="NUCB — Nagoya University of Commerce &amp; Business" width="273" height="50" />
+        <img class="wm-logo wm-logo-lawson" src="assets/logos/org-lawson.svg" alt="Lawson" width="742" height="113" />
+        <span class="wm-nebulae">NEBULAE-SOFT</span>
+        <img class="wm-logo wm-logo-gaotek" src="assets/logos/org-gaotek.jpg" alt="GAOTek" width="179" height="36" />
+        <img class="wm-logo wm-logo-yale" src="assets/logos/org-yale.svg" alt="Yale University" width="500" height="216" />
+        <span class="wm-tedx">TED<em>x</em></span>
+      </div>
+      <div class="wordmarks-set wordmarks-set-duplicate" aria-hidden="true">
+        <img class="wm-logo wm-logo-nucb" src="assets/logos/org-nucb.svg" alt="" width="273" height="50" />
+        <img class="wm-logo wm-logo-lawson" src="assets/logos/org-lawson.svg" alt="" width="742" height="113" />
+        <span class="wm-nebulae">NEBULAE-SOFT</span>
+        <img class="wm-logo wm-logo-gaotek" src="assets/logos/org-gaotek.jpg" alt="" width="179" height="36" />
+        <img class="wm-logo wm-logo-yale" src="assets/logos/org-yale.svg" alt="" width="500" height="216" />
+        <span class="wm-tedx">TED<em>x</em></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SECTIONS WITH LEFT-RAIL SPINE ================= -->
+  <main class="sections">
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>About</h2>
+      </div>
+      <section class="card" id="about" aria-label="About">
+        <div class="about-text">
+          <p>I&rsquo;m a second-year BBA student at Nagoya University of Commerce &amp; Business (NUCB), originally from Bangladesh and now based in Nagoya, Japan.</p>
+          <p>My interests sit where business meets numbers &mdash; economics, finance and data analytics. Alongside my degree, I&rsquo;m building a serious foundation in probability, statistics, econometrics and programming (C++ and Python), a few hours every day after class.</p>
+          <p>My next step is a master&rsquo;s degree in quantitative economics here in Japan. I&rsquo;m always glad to connect with students and researchers in economics, finance and data &mdash; especially the international community here in Nagoya.</p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-num">6</div>
+            <div class="stat-label">Certificates</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">29</div>
+            <div class="stat-label">Skills on LinkedIn</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Languages</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">5.00</div>
+            <div class="stat-label">SSC &amp; HSC GPA</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Experience</h2>
+      </div>
+      <section class="card" id="experience" aria-label="Experience">
+        <div class="xp-list">
+
+          <article class="xp">
+            <div class="xp-date">Jan 2025 &ndash; Mar 2025</div>
+            <div class="xp-org">Nebulae-Soft</div>
+            <h3 class="xp-role">Business Development Intern</h3>
+            <p>Business development internship. Supported market research and business development work, including evaluating organisational performance and preparing strategic recommendations.</p>
+          </article>
+
+          <article class="xp">
+            <div class="xp-date">Jan 2025 &ndash; Feb 2025</div>
+            <div class="xp-org">GAOTek Inc.</div>
+            <h3 class="xp-role">Business Development (B2B) Intern</h3>
+            <p>B2B business development internship. Supported business development and client outreach activities.</p>
+          </article>
+
+          <article class="xp">
+            <div class="xp-date">Jan 2021 &ndash; Jan 2025</div>
+            <div class="xp-org">Self-employed &mdash; Remote</div>
+            <h3 class="xp-role">Frontend Developer</h3>
+            <p>Four years of freelance frontend development, building and maintaining websites with HTML, CSS, JavaScript, Git and the Bulma framework.</p>
+          </article>
+
+          <article class="xp">
+            <div class="xp-date">Aug 2025 &ndash; Present</div>
+            <div class="xp-org">Lawson, Inc. &mdash; Nagoya, Japan</div>
+            <h3 class="xp-role">Salesperson (Part-time)</h3>
+            <p>Part-time sales associate at a Lawson store in Nagoya, working alongside my full-time studies at NUCB.</p>
+          </article>
+
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Certificates</h2>
+      </div>
+      <section class="card" id="certificates" aria-label="Certificates">
+        <ul class="cert-list">
+          <li>
+            <span class="cert-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <div>
+              <div class="cert-name">Financial Markets</div>
+              <div class="cert-org">Yale University (Coursera)</div>
+              <ul class="cert-skills">
+                <li>Financial Markets</li>
+                <li>Financial Analysis</li>
+                <li>Economic Insights</li>
+              </ul>
+            </div>
+            <span class="cert-date">Jan 2025</span>
+          </li>
+          <li>
+            <span class="cert-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <div>
+              <div class="cert-name">Financial Accounting: Foundations</div>
+              <div class="cert-org">University of Illinois Urbana-Champaign, Gies College of Business (Coursera)</div>
+              <ul class="cert-skills">
+                <li>Financial Accounting</li>
+                <li>Financial Statements</li>
+                <li>Accounting</li>
+              </ul>
+            </div>
+            <span class="cert-date">Jan 2025</span>
+          </li>
+          <li>
+            <span class="cert-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <div>
+              <div class="cert-name">Excel for Corporate Finance Professionals</div>
+              <div class="cert-org">LinkedIn Learning</div>
+              <ul class="cert-skills">
+                <li>Microsoft Excel</li>
+                <li>Corporate Finance</li>
+                <li>Financial Modeling</li>
+              </ul>
+            </div>
+            <span class="cert-date">Jan 2025</span>
+          </li>
+          <li>
+            <span class="cert-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <div>
+              <div class="cert-name">Introduction to Finance: The Basics</div>
+              <div class="cert-org">LinkedIn Learning</div>
+              <ul class="cert-skills">
+                <li>Finance</li>
+                <li>Financial Analysis</li>
+              </ul>
+            </div>
+            <span class="cert-date">Jan 2025</span>
+          </li>
+          <li>
+            <span class="cert-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <div>
+              <div class="cert-name">Developing Business Acumen</div>
+              <div class="cert-org">LinkedIn Learning</div>
+              <ul class="cert-skills">
+                <li>Business Acumen</li>
+                <li>Business Development</li>
+              </ul>
+            </div>
+            <span class="cert-date">Jan 2025</span>
+          </li>
+          <li>
+            <span class="cert-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <div>
+              <div class="cert-name">Food &amp; Beverage Organizer</div>
+              <div class="cert-org">TEDxCoU</div>
+            </div>
+            <span class="cert-date">2023</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Skills</h2>
+      </div>
+      <section class="card" id="skills" aria-label="Skills">
+        <div class="skill-group">
+          <h3>Finance &amp; Data</h3>
+          <ul class="chips">
+            <li>Financial Analysis</li>
+            <li>Financial Modeling</li>
+            <li>Corporate Finance</li>
+            <li>Financial Accounting</li>
+            <li>Microsoft Excel</li>
+            <li>Market Research</li>
+            <li>Analytical Skills</li>
+            <li>Data Analysis</li>
+            <li>Economics</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web Development</h3>
+          <ul class="chips">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git</li>
+          </ul>
+        </div>
+        <ul class="tiles" aria-label="Tools and technologies">
+          <li class="tile tile-excel" title="Microsoft Excel"><img src="assets/logos/excel.svg" alt="Microsoft Excel" width="26" height="26" loading="lazy" onerror="this.parentNode.classList.add('no-logo')" /><span class="tile-fallback" aria-hidden="true">X</span></li>
+          <li class="tile tile-html" title="HTML5"><img src="assets/logos/html5.svg" alt="HTML5" width="26" height="26" loading="lazy" onerror="this.parentNode.classList.add('no-logo')" /><span class="tile-fallback" aria-hidden="true">&lt;h&gt;</span></li>
+          <li class="tile tile-css" title="CSS3"><img src="assets/logos/css3.svg" alt="CSS3" width="26" height="26" loading="lazy" onerror="this.parentNode.classList.add('no-logo')" /><span class="tile-fallback" aria-hidden="true">#</span></li>
+          <li class="tile tile-js" title="JavaScript"><img src="assets/logos/javascript.svg" alt="JavaScript" width="26" height="26" loading="lazy" onerror="this.parentNode.classList.add('no-logo')" /><span class="tile-fallback" aria-hidden="true">JS</span></li>
+          <li class="tile tile-git" title="Git"><img src="assets/logos/git.svg" alt="Git" width="26" height="26" loading="lazy" onerror="this.parentNode.classList.add('no-logo')" /><span class="tile-fallback" aria-hidden="true">&#9115;</span></li>
+        </ul>
+        <div class="tools-group">
+          <h3>Tools I Use</h3>
+          <ul class="tools-list">
+            <li class="tool"><span class="tool-icon"><img src="assets/logos/excel.svg" alt="Microsoft Excel" width="22" height="22" loading="lazy" /></span><span class="tool-name">Microsoft Excel</span></li>
+            <li class="tool"><span class="tool-icon"><img src="assets/logos/googlecolab.svg" alt="Google Colab" width="22" height="22" loading="lazy" /></span><span class="tool-name">Google Colab</span></li>
+            <li class="tool"><span class="tool-icon"><img src="assets/logos/tableau.svg" alt="Tableau" width="22" height="22" loading="lazy" /></span><span class="tool-name">Tableau</span></li>
+            <li class="tool"><span class="tool-icon"><img src="assets/logos/git.svg" alt="Git" width="22" height="22" loading="lazy" /></span><span class="tool-name">Git</span></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Currently Studying</h2>
+      </div>
+      <section class="card" id="studying" aria-label="Currently Studying">
+        <div>
+          <span class="study-note"><span class="dot" aria-hidden="true"></span>Self-study &middot; in progress</span>
+        </div>
+        <div class="study-grid">
+          <div class="study-item"><div class="study-tile study-tile-glyph" aria-hidden="true">&sum;</div>Probability &amp; Statistics<span>Self-study alongside the BBA</span></div>
+          <div class="study-item"><div class="study-tile" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17.5 8 11l4 3.5L18.5 6"/><path d="M14.5 6h4v4"/></svg></div>Econometrics<span>Self-study alongside the BBA</span></div>
+          <div class="study-item"><div class="study-tile"><img src="assets/logos/cplusplus.svg" alt="C++" width="26" height="26" loading="lazy" /></div>C++<span>Self-study alongside the BBA</span></div>
+          <div class="study-item"><div class="study-tile"><img src="assets/logos/tableau.svg" alt="Tableau" width="26" height="26" loading="lazy" /></div>Data Analysis<span>Self-study alongside the BBA</span></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Projects</h2>
+      </div>
+      <section class="card" id="projects" aria-label="Projects">
+        <div class="proj-grid">
+          <a class="proj" href="https://github.com/tohidulshuvo" target="_blank" rel="noopener">
+            <div class="proj-head">
+              <span class="proj-tile"><img src="assets/logos/github.svg" alt="GitHub" width="28" height="28" loading="lazy" /></span>
+              <div>
+                <div class="proj-title">GitHub</div>
+                <div class="proj-handle">@tohidulshuvo</div>
+              </div>
+              <span class="proj-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </div>
+            <p class="proj-desc">Code, data and project write-ups &mdash; the home of my work.</p>
+          </a>
+          <a class="proj" href="https://public.tableau.com/app/profile/tohidul.shuvo" target="_blank" rel="noopener">
+            <div class="proj-head">
+              <span class="proj-tile"><img src="assets/logos/tableau.svg" alt="Tableau" width="28" height="28" loading="lazy" /></span>
+              <div>
+                <div class="proj-title">Tableau Public</div>
+                <div class="proj-handle">Tohidul Shuvo</div>
+              </div>
+              <span class="proj-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </div>
+            <p class="proj-desc">Interactive dashboards and data visualisations.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Education</h2>
+      </div>
+      <section class="card" id="education" aria-label="Education">
+        <div class="edu-list">
+          <div class="edu-item">
+            <h3>Nagoya University of Commerce &amp; Business (NUCB)</h3>
+            <p>Bachelor of Business Administration (BBA), second year</p>
+          </div>
+          <div class="edu-item">
+            <h3>Ibne Taimiya School &amp; College</h3>
+            <p>SSC &amp; HSC, Science &middot; GPA 5.00 in both</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Languages</h2>
+      </div>
+      <section class="card" id="languages" aria-label="Languages">
+        <div class="lang-grid">
+          <div class="lang-item">
+            <div class="lang-name">English</div>
+            <div class="lang-level">Professional working</div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-name">Bengali</div>
+            <div class="lang-level">Native</div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-name">Japanese</div>
+            <div class="lang-level">Elementary (learning)</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="srow">
+      <div class="rail">
+        <h2 class="rail-label"><span class="dot" aria-hidden="true"></span>Get in Touch</h2>
+      </div>
+      <section class="card contact-card" id="contact" aria-label="Get in touch">
+        <p class="contact-title">Get in touch</p>
+        <p>The best way to reach me is on LinkedIn.</p>
+        <a class="btn" href="https://www.linkedin.com/in/tohidul-islam-shuvo/" target="_blank" rel="noopener">View LinkedIn</a>
+        <div class="contact-row">
+          <a href="assets/Shuvo-Tohidul-Islam-CV.pdf" download="Shuvo-Tohidul-Islam-CV.pdf">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            Download CV
+          </a>
+          <a class="contact-mail" href="mailto:tohidulislamshuvo7@gmail.com">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            tohidulislamshuvo7@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/tohidul-islam-shuvo/" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+<footer>
+  <div class="rule" aria-hidden="true"></div>
+  Shuvo Tohidul Islam &middot; Nagoya, Japan
+</footer>
+
+</body>
+</html>
